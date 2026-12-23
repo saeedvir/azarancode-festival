@@ -1,0 +1,6 @@
+{
+  "name": "جشنواره شروع آنلاین آذران کد",
+  "description": "فروشگاه اینترنتی اختصاصی خود را با آذران کد راه‌اندازی کنید. دو نسخه معمولی و حرفه‌ای، دامنه رایگان، تخفیف هاست و همراهی برای دریافت درگاه پرداخت و اینماد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
